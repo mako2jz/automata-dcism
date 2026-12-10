@@ -79,6 +79,10 @@ code { background: var(--accent-soft); color: var(--ink); padding: .1em .35em; b
 .sidebar .code { font: 600 .7rem/1 var(--font-mono); color: #a5b4fc; background: rgb(255 255 255 / .07); min-width: 2.6em; letter-spacing: 0; }
 .sidebar .prog { margin-left: auto; font: 600 .7rem/1 var(--font-mono); background: rgb(255 255 255 / .07); padding: 4px 7px; border-radius: 99px; color: var(--side-muted); }
 .sidebar .prog.full { background: #166534; color: #dcfce7; }
+.sidebar { display: flex; flex-direction: column; }
+.side-foot { margin-top: auto; padding-top: 14px; border-top: 1px solid rgb(255 255 255 / .07); }
+.side-foot a { display: flex; gap: 10px; align-items: center; color: var(--side-muted); text-decoration: none; padding: 9px 12px; border-radius: 10px; font-size: .88rem; min-height: 40px; }
+.side-foot a:hover { background: var(--side-hover); color: #fff; }
 
 main { min-width: 0; padding: 36px clamp(16px, 4vw, 56px) 96px; max-width: 1240px; width: 100%; outline: none; }
 .prose { max-width: 74ch; } .prose li { margin: .3em 0; } .prose p { margin: .7em 0; }
@@ -287,6 +291,8 @@ table.tt.edit td { padding: 3px; } table.tt.edit input:not([type]) { width: 76px
   #menu-btn { display: inline-grid; }
   .side-nav { display: none; padding: 8px 0 12px; }
   .sidebar.open .side-nav { display: block; }
+  .side-foot { display: none; }
+  .sidebar.open .side-foot { display: block; }
   main { padding: 22px 16px 72px; }
   .ed-body { grid-template-columns: minmax(0, 1fr); }
   .pg-head .row, .pg-head .row > label { width: 100%; }
